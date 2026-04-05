@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/danganan-final_project/static/css/main.71e97234.css",
+    "main.js": "/danganan-final_project/static/js/main.fa594122.js",
+    "static/js/453.a020281c.chunk.js": "/danganan-final_project/static/js/453.a020281c.chunk.js",
+    "index.html": "/danganan-final_project/index.html",
+    "main.71e97234.css.map": "/danganan-final_project/static/css/main.71e97234.css.map",
+    "main.fa594122.js.map": "/danganan-final_project/static/js/main.fa594122.js.map",
+    "453.a020281c.chunk.js.map": "/danganan-final_project/static/js/453.a020281c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.71e97234.css",
+    "static/js/main.fa594122.js"
+  ]
+}
